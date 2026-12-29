@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://takie-dela-sobachka.ru/sitemap.xml
