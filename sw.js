@@ -1,6 +1,6 @@
 /* Тотем Собачки — service worker: офлайн-кеш и установка как приложение.
    При обновлении файлов сайта увеличьте версию CACHE (v5 → v6 …). */
-const CACHE = 'totem-sobachka-v5';
+const CACHE = 'totem-sobachka-v6';
 
 const CORE = [
   './',
