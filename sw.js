@@ -1,6 +1,6 @@
 /* Тотем Собачки — service worker: офлайн-кеш и установка как приложение.
    При обновлении файлов сайта увеличьте версию CACHE (v5 → v6 …). */
-const CACHE = 'totem-sobachka-v6';
+const CACHE = 'totem-sobachka-v8';
 
 const CORE = [
   './',
@@ -15,6 +15,7 @@ const CORE = [
   'favicon.svg',
   'apple-touch-icon.png',
   'sbp-qr.png',
+  'icons/logo-corgi.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
   'icons/icon-maskable-192.png',
